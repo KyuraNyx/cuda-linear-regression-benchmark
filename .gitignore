@@ -1,0 +1,28 @@
+# Compiled CUDA binaries & build artifacts
+linear_regression_cuda
+*.exe
+*.o
+*.out
+*.obj
+*.lib
+*.exp
+
+# Generated benchmark outputs
+*.csv
+results/
+
+# Python caches & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
